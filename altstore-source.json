@@ -29,6 +29,15 @@
       },
       "versions": [
         {
+          "version": "0.6.11",
+          "buildVersion": "30",
+          "date": "2026-12-28",
+          "localizedDescription": "PULSE 0.6.11 (build 30). Uso pessoal e não comercial.",
+          "downloadURL": "https://github.com/PedroCunha25/pulse-dist/releases/download/v0.6.11/PULSE-v0.6.11.ipa",
+          "size": 22161006,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.6.10",
           "buildVersion": "29",
           "date": "2026-11-25",
